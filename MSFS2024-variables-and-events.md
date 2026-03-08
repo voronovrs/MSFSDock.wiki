@@ -3,7 +3,7 @@ MSFSDock plugin supports generic MSFS2024 variables and events. You can use this
 
 Description and IDs of standard events could be found here: <https://docs.flightsimulator.com/html/Programming_Tools/Event_IDs/Event_IDs.htm>
 
-Description and IDs of standard events could be found here (split by aircraft system):  <https://docs.flightsimulator.com/html/Programming_Tools/SimVars/Aircraft_SimVars/Aircraft_AutopilotAssistant_Variables.htm>
+Description and IDs of standard variables could be found here (split by aircraft system):  <https://docs.flightsimulator.com/html/Programming_Tools/SimVars/Aircraft_SimVars/Aircraft_AutopilotAssistant_Variables.htm>
 
 ## Notes
 1. IDs for standard variables and events will be used for autocomplete when using "Common" actions.
