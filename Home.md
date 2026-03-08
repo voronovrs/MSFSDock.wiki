@@ -14,6 +14,6 @@ The MSFSDock plugin id designed to interact with Microsoft Flight Simulator 2024
 * Trigger simulator events (buttons, switches etc.)
 * PMDG 737 support (yet to come)
 
-# Types of variables and events
-
+# Index
+[Plugin installation](Installation)
 [text](Information-about-basic-MSFS2024-variables-and-events)
