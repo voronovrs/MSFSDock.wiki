@@ -9,9 +9,9 @@ MSFSDock plugin can use events from Mobiflight event module. This module will al
 ## Configuring WASM module
 1. Add events.txt file in your community folder path mobiflight-event-module/modules/events.txt
 2. Add events you need in this file, for example:
-`//Microsoft/737 Max 2024`
-`FCC_ALT_HLD_PUSH#(>B:FCC_ALT_HLD_PUSH)`
-`FCC_VNAV_PUSH#(>B:FCC_VNAV_PUSH)`
+> //Microsoft/737 Max 2024\
+> FCC_ALT_HLD_PUSH#(>B:FCC_ALT_HLD_PUSH)\
+> FCC_VNAV_PUSH#(>B:FCC_VNAV_PUSH)
 3. Save file. Now you need to specify event.txt file size in bytes in mobiflight-event-module/layout.json for it to properly load, for example
 >     {
 >       "path": "modules/events.txt",
@@ -21,11 +21,11 @@ MSFSDock plugin can use events from Mobiflight event module. This module will al
 4. Now run sim, after loading to menu check in console (~) that there were no errors in loading WASM module.
 
 ## Where to find events
-Try searching [here](https://simionic.net/events.txt)
+Try searching [here](https://simionic.net/events.txt)\
 Or in [hubhop](https://hubhop.mobiflight.com/presets/)
 
 ## Using WASM in MSFSDock
 To use WASM events in  MSFSDock after proper module configuration, specify event you want to trigger in action with MobiFlight. prefix, for example:
-> (Asobo 737Max8)
-> Toggle VNAV - MobiFlight.FCC_VNAV_PUSH
+> (Asobo 737Max8)\
+> Toggle VNAV - MobiFlight.FCC_VNAV_PUSH\
 > Toggle Alt Hold - MobiFlight.FCC_ALT_HLD_PUSH
