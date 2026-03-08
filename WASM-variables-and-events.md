@@ -9,10 +9,9 @@ MSFSDock plugin can use events from Mobiflight event module. This module will al
 ## Configuring WASM module
 1. Add events.txt file in your community folder path mobiflight-event-module/modules/events.txt
 2. Add events you need in this file, for example:
-> //Microsoft/737 Max 2024/Efis
-> EFIS_ARPT_1_PUSH#(>B:EFIS_ARPT_1_PUSH)
-> EFIS_BARO_1_Dec#1 (>B:EFIS_BARO_1_Dec)
-> EFIS_BARO_1_Inc#1 (>B:EFIS_BARO_1_Inc)
+`//Microsoft/737 Max 2024`
+`FCC_ALT_HLD_PUSH#(>B:FCC_ALT_HLD_PUSH)`
+`FCC_VNAV_PUSH#(>B:FCC_VNAV_PUSH)`
 3. Save file. Now you need to specify event.txt file size in bytes in mobiflight-event-module/layout.json for it to properly load, for example
 >     {
 >       "path": "modules/events.txt",
