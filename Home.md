@@ -21,6 +21,6 @@ The MSFSDock plugin id designed to interact with Microsoft Flight Simulator 2024
 
 ## Variables and events
 * [Generic MSFS variables and events](MSFS2024-variables-and-events)
-* [Internal variables (L:vars)](WASM-variables-and-events)
+* [Internal variables (L:vars)](Internal-variables)
 * [Mobiflight/WASM variables and events](WASM-variables-and-events)
 * [PMDG variables and events](PMDG-variables-and-events)
