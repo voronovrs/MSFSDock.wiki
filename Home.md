@@ -15,8 +15,12 @@ The MSFSDock plugin id designed to interact with Microsoft Flight Simulator 2024
 * PMDG 737 support (yet to come)
 
 # Index
-[Plugin installation](Installation)
+## Installation and actions description
+* [Plugin installation](Installation)
+* [Actions](https://github.com/voronovrs/MSFSDock/blob/master/com.rvoronov.msfsDock.sdPlugin/docs/ACTIONS.md)
 
-[text](Information-about-basic-MSFS2024-variables-and-events)
-
-[Actions](https://github.com/voronovrs/MSFSDock/blob/master/com.rvoronov.msfsDock.sdPlugin/docs/ACTIONS.md)
+## Variables and events
+* [Generic MSFS variables and events](MSFS2024-variables-and-events)
+* [Internal variables (L:vars)](WASM-variables-and-events)
+* [Mobiflight/WASM variables and events](WASM-variables-and-events)
+* [PMDG variables and events](PMDG-variables-and-events)
