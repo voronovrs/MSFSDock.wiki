@@ -16,4 +16,5 @@ The MSFSDock plugin id designed to interact with Microsoft Flight Simulator 2024
 
 # Index
 [Plugin installation](Installation)
+
 [text](Information-about-basic-MSFS2024-variables-and-events)
