@@ -1,5 +1,5 @@
 # PMDG variables and events
-MSFSDock can work with PMDG 737-800 (777 should work as well) using PMDG SDK. Use PMDG prefixed actions to control your PMDG aircraft.
+MSFSDock can work with PMDG 737-800 (777 should work as well) using PMDG SDK. Use EVT_ prefixed actions to control your PMDG aircraft.
 
 ## Picking variables and events
 When using PMDG actions autocomplete will suggest you suitable PMDG variables end events.\
